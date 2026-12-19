@@ -8,3 +8,4 @@ mlflow.db
 best_model.json
 .~lock.*
 deliverables/
+CLAUDE.md
