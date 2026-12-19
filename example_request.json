@@ -1,0 +1,20 @@
+{
+  "bedrooms": 4,
+  "bathrooms": 2.75,
+  "sqft_living": 2345,
+  "sqft_lot": 6123,
+  "floors": 2,
+  "waterfront": "N",
+  "view": 1,
+  "condition": "Good",
+  "grade": 8,
+  "sqft_above": 1815,
+  "sqft_basement": 530,
+  "yr_built": 1987,
+  "yr_renovated": 0,
+  "zipcode": 98115,
+  "lat": 47.6841,
+  "long": -122.2917,
+  "sqft_living15": 2110,
+  "sqft_lot15": 5987
+}

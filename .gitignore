@@ -1,0 +1,10 @@
+.venv/
+.venv-airflow/
+.airflow/
+__pycache__/
+data/
+mlartifacts/
+mlflow.db
+best_model.json
+.~lock.*
+deliverables/
